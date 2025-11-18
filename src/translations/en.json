@@ -1,0 +1,101 @@
+{
+  "forgot_password": {
+    "button": "Reset Password",
+    "email_label": "Email Address",
+    "subtitle": "Enter your registered email address",
+    "title": "Enter email address"
+  },
+  "login": {
+    "account": "Account",
+    "confirm_password": "Confirm Password",
+    "enter_email_password": "Enter your email and password to log in",
+    "forgot_password": "Forgot Password ?",
+    "login_button": "Login",
+    "no_account": "Don't have an account?",
+    "or": "Or",
+    "password": "Password",
+    "sign_in_to_your": "Sign in to your",
+    "sign_up": "Sign Up",
+    "terms": {
+      "agreement": "I have read, understood and agree to the",
+      "and": "and",
+      "privacy": "Privacy Policy",
+      "terms": "Terms of services"
+    },
+    "username": "Username or Email Address",
+    "validation": {
+      "email_required": "Email is required",
+      "invalid_email": "Please enter a valid email address",
+      "name_required": "Name is required",
+      "password_min_length": "Password must be at least 8 characters",
+      "password_required": "Password is required",
+      "terms_required": "Terms and conditions must be accepted",
+      "username_email_required": "Username or email is required"
+    }
+  },
+  "onboarding": {
+    "get_started": "Get Started",
+    "message": "Welcome to POV app site",
+    "welcome": "Welcome to POV app site"
+  },
+  "otp": {
+    "code": "Verification Code",
+    "did_not_receive_code": "Didn't receive the code?",
+    "enter_code": "Enter the code we just sent on your email address",
+    "enter_code_forgot_password": "Enter the code we just sent on your email address",
+    "forgot_password_title": "Forgot password?",
+    "resend_code": "Resend",
+    "reset_password": "Reset Password",
+    "verification": "OTP Verification",
+    "verify": "Verify"
+  },
+  "reset_password": {
+    "button": "Save Password",
+    "confirm_password": "Confirm Password",
+    "info_message": "Passwords must be of at least 8 characters.",
+    "new_password": "New Password",
+    "subtitle": "Enter your new password",
+    "title": "Reset your password",
+    "validation": {
+      "password_min_length": "Password must be at least 8 characters",
+      "passwords_dont_match": "Passwords don't match"
+    }
+  },
+  "settings": {
+    "about": "About",
+    "app_name": "App Name",
+    "arabic": "Arabic",
+    "english": "English",
+    "generale": "General",
+    "github": "Github",
+    "language": "Language",
+    "links": "Links",
+    "logout": "Logout",
+    "more": "More",
+    "privacy": "Privacy Policy",
+    "rate": "Rate",
+    "share": "Share",
+    "support": "Support",
+    "support_us": "Support Us",
+    "terms": "Terms of Service",
+    "theme": {
+      "dark": "Dark",
+      "light": "Light",
+      "system": "System",
+      "title": "Theme"
+    },
+    "title": "Settings",
+    "version": "Version",
+    "website": "Website"
+  },
+  "signup": {
+    "already_have_account": "Already have an account?",
+    "button": "Sign Up",
+    "log_in": "Log in",
+    "subtitle": "Create an account to continue!",
+    "title": "Sign up"
+  },
+  "welcome": {
+    "message": "Welcome to POV app site"
+  }
+}

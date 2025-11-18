@@ -1,0 +1,101 @@
+{
+  "forgot_password": {
+    "button": "إرسال رابط الإعادة تعيين",
+    "email_label": "عنوان البريد الإلكتروني",
+    "subtitle": "أدخل عنوان بريدك الإلكتروني وسنرسل لك رابط لإعادة تعيين كلمة المرور",
+    "title": "نسيت كلمة المرور"
+  },
+  "login": {
+    "account": "الحساب",
+    "confirm_password": "تأكيد كلمة المرور",
+    "enter_email_password": "أدخل بريدك الإلكتروني وكلمة المرور لتسجيل الدخول",
+    "forgot_password": "نسيت كلمة المرور؟",
+    "login_button": "تسجيل الدخول",
+    "no_account": "ليس لديك حساب؟",
+    "or": "أو",
+    "password": "كلمة المرور",
+    "sign_in_to_your": "تسجيل الدخول إلى",
+    "sign_up": "التسجيل",
+    "terms": {
+      "agreement": "لقد قرأت وفهمت ووافقت على",
+      "and": "و",
+      "privacy": "سياسة الخصوصية",
+      "terms": "شروط الخدمة"
+    },
+    "username": "اسم المستخدم أو عنوان البريد الإلكتروني",
+    "validation": {
+      "email_required": "البريد الإلكتروني مطلوب",
+      "invalid_email": "تنسيق البريد الإلكتروني غير صالح",
+      "name_required": "الاسم مطلوب",
+      "password_min_length": "يجب أن تتكون كلمة المرور من 8 أحرف على الأقل",
+      "password_required": "كلمة المرور مطلوبة",
+      "terms_required": "يجب الموافقة على الشروط والأحكام",
+      "username_email_required": "اسم المستخدم أو البريد الإلكتروني مطلوب"
+    }
+  },
+  "onboarding": {
+    "get_started": "البدء",
+    "message": "مرحبا بكم في موقع تطبيق",
+    "welcome": "مرحبا بكم في موقع تطبيق"
+  },
+  "otp": {
+    "code": "رمز التحقق",
+    "did_not_receive_code": "لم تتلقى الرمز؟",
+    "enter_code": "أدخل الرمز المكون من 6 أرقام المرسل إلى رقم هاتفك المحمول",
+    "enter_code_forgot_password": "أدخل الرمز المرسل إلى عنوان بريدك الإلكتروني xyz@email.com",
+    "forgot_password_title": "نسيت كلمة المرور؟",
+    "resend_code": "إعادة إرسال الرمز",
+    "reset_password": "إعادة تعيين كلمة المرور",
+    "verification": "التحقق",
+    "verify": "تحقق"
+  },
+  "reset_password": {
+    "button": "حفظ كلمة المرور",
+    "confirm_password": "تأكيد كلمة المرور",
+    "info_message": "يجب أن تتكون كلمات المرور من 8 أحرف على الأقل.",
+    "new_password": "كلمة المرور الجديدة",
+    "subtitle": "أدخل كلمة المرور الجديدة",
+    "title": "إعادة تعيين كلمة المرور",
+    "validation": {
+      "password_min_length": "يجب أن تتكون كلمة المرور من 8 أحرف على الأقل",
+      "passwords_dont_match": "كلمات المرور غير متطابقة"
+    }
+  },
+  "settings": {
+    "about": "حول التطبيق ",
+    "app_name": "اسم التطبيق",
+    "arabic": "عربي",
+    "english": "إنجليزي",
+    "generale": "عام",
+    "github": "جيثب",
+    "language": "لغة",
+    "links": "الروابط",
+    "logout": "تسجيل خروج",
+    "more": "أكثر",
+    "privacy": "سياسة الخصوصية",
+    "rate": "تقييم",
+    "share": "شارك",
+    "support": "الدعم",
+    "support_us": "ادعمنا",
+    "terms": "شروط الخدمة",
+    "theme": {
+      "dark": "مظلم",
+      "light": "خفيفة",
+      "system": "System",
+      "title": "سمة"
+    },
+    "title": "إعدادات",
+    "version": "إصدار",
+    "website": "موقع الكتروني"
+  },
+  "signup": {
+    "already_have_account": "هل لديك حساب بالفعل؟",
+    "button": "إنشاء حساب",
+    "log_in": "تسجيل الدخول",
+    "subtitle": "إنشاء حساب للمتابعة!",
+    "title": "إنشاء حساب"
+  },
+  "welcome": {
+    "message": "مرحبا بكم في موقع تطبيق"
+  }
+}

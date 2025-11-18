@@ -1,0 +1,2 @@
+patchedDependencies:
+  react-native-gifted-chat: patches/react-native-gifted-chat.patch

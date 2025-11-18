@@ -1,0 +1,10 @@
+appId: com.pov.development
+tags:
+  - util
+---
+- clearState
+- launchApp
+- assertVisible: 'POV Starter'
+- assertVisible: "Let's Get Started "
+- tapOn: "Let's Get Started "
+- assertVisible: 'Sign In'
